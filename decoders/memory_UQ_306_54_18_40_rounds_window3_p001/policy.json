@@ -1,0 +1,19 @@
+{
+  "p": 0.001,
+  "basis": "X",
+  "cohort_shots": 250000,
+  "config": {
+    "batch": 2048,
+    "iterations": 10,
+    "layers": 32,
+    "warps": 16,
+    "sp_iters": 3,
+    "ramp": 4.0,
+    "alpha": 0.99,
+    "continuation": 0,
+    "follow_batch": 256,
+    "adaptive_relay": true
+  },
+  "circuit_sha256": "668ce52adc79297dbee617d11b5207e813eeed9dd5675cdbe7103e5118d800e9",
+  "graph_sha256": "090a843ac365d2c474e41fecffad2b1ab89ea402d763b0cd170f327efd4157cf"
+}

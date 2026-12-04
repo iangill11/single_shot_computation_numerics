@@ -1,0 +1,11 @@
+{
+  "basis": "X",
+  "policy": {
+    "opening": 8,
+    "opening_limit": 4,
+    "second": 20,
+    "second_limit": 6,
+    "batch": 1024,
+    "second_batch": 256
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "memory_UQ_306_54_18_18_rounds_p0.001_X_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.001_X_init.stim",
+    "sha256": "8ae01896b728678059752ef8a7d2ffee983c58c76a3bde716258346789b84820",
+    "decoder": "memory_UQ_306_54_18_18_rounds_p001",
+    "basis": "X",
+    "p": 0.001,
+    "model": "decoders/memory_UQ_306_54_18_18_rounds_p001/parameters/X_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_306_54_18_18_rounds_p0.001_Z_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.001_Z_init.stim",
+    "sha256": "0b214ad578bb572ead7801e2d30aae3c49f29f25c7fda6c5919eb56b86ffef6d",
+    "decoder": "memory_UQ_306_54_18_18_rounds_p001",
+    "basis": "Z",
+    "p": 0.001,
+    "model": "decoders/memory_UQ_306_54_18_18_rounds_p001/parameters/Z_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_306_54_18_18_rounds_p0.002_X_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.002_X_init.stim",
+    "sha256": "7b4d1aa79fe5c4e3ff70f80cc9b285463e4259cc1c69932548ed6a031894ac58",
+    "decoder": "memory_UQ_306_54_18_18_rounds_p002",
+    "basis": "X",
+    "p": 0.002,
+    "model": "decoders/memory_UQ_306_54_18_18_rounds_p002/parameters/X_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_306_54_18_18_rounds_p0.002_Z_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.002_Z_init.stim",
+    "sha256": "8d93c311760176ee39cce936cb944a9745dcd9b56de22887890c65e5ff639493",
+    "decoder": "memory_UQ_306_54_18_18_rounds_p002",
+    "basis": "Z",
+    "p": 0.002,
+    "model": "decoders/memory_UQ_306_54_18_18_rounds_p002/parameters/Z_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_306_54_18_18_rounds_p0.003_X_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.003_X_init.stim",
+    "sha256": "abb1bce6d26aa0be232204092d98a09227005f5624ff065f562204fce543b010",
+    "decoder": "memory_UQ_306_54_18_18_rounds_p003",
+    "basis": "X",
+    "p": 0.003,
+    "model": "decoders/memory_UQ_306_54_18_18_rounds_p003/parameters/X_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_306_54_18_18_rounds_p0.003_Z_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.003_Z_init.stim",
+    "sha256": "0ee2a4ff08415200cf214c4d0eeb8bc5f59803bb74db1beb7dd485991dbf8cbd",
+    "decoder": "memory_UQ_306_54_18_18_rounds_p003",
+    "basis": "Z",
+    "p": 0.003,
+    "model": "decoders/memory_UQ_306_54_18_18_rounds_p003/parameters/Z_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_510_54_24_24_rounds_p0.002_X_init": {
+    "circuit": "circuits/memory/memory_UQ_510_54_24_24_rounds_p0.002_X_init.stim",
+    "sha256": "756e0f6110d15038203f8cbde7e9f95c298a5e13efb90e80e6cd2d25c076a618",
+    "decoder": "memory_UQ_510_54_24_24_rounds_p002",
+    "basis": "X",
+    "p": 0.002,
+    "model": "decoders/memory_UQ_510_54_24_24_rounds_p002/parameters/X_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_510_54_24_24_rounds_p0.002_Z_init": {
+    "circuit": "circuits/memory/memory_UQ_510_54_24_24_rounds_p0.002_Z_init.stim",
+    "sha256": "8677accc2b965c8ba4b0059f4c1d1143c025826204641e95ea1f5170a9abcbe6",
+    "decoder": "memory_UQ_510_54_24_24_rounds_p002",
+    "basis": "Z",
+    "p": 0.002,
+    "model": "decoders/memory_UQ_510_54_24_24_rounds_p002/parameters/Z_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_510_54_24_24_rounds_p0.003_X_init": {
+    "circuit": "circuits/memory/memory_UQ_510_54_24_24_rounds_p0.003_X_init.stim",
+    "sha256": "fca0955dbdb35895b1797bc4b6117cf3c8039b7011464e670df4c39325671f01",
+    "decoder": "memory_UQ_510_54_24_24_rounds_p003",
+    "basis": "X",
+    "p": 0.003,
+    "model": "decoders/memory_UQ_510_54_24_24_rounds_p003/parameters/X_init",
+    "requirements": "requirements.txt"
+  },
+  "memory_UQ_510_54_24_24_rounds_p0.003_Z_init": {
+    "circuit": "circuits/memory/memory_UQ_510_54_24_24_rounds_p0.003_Z_init.stim",
+    "sha256": "20e342261c902404b15eeac6334d6808d07b30146d911e828806c8b02dbf2904",
+    "decoder": "memory_UQ_510_54_24_24_rounds_p003",
+    "basis": "Z",
+    "p": 0.003,
+    "model": "decoders/memory_UQ_510_54_24_24_rounds_p003/parameters/Z_init",
+    "requirements": "requirements.txt"
+  },
+  "path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18_p0.001_X_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18_p0.001_X_init.stim",
+    "sha256": "2c5e0f032143e10799680e3a1b65b603a6192032804797377fee06a884cf3c73",
+    "decoder": "path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18",
+    "basis": "X",
+    "p": 0.001,
+    "model": "decoders/path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18/models/X",
+    "requirements": "requirements.txt"
+  },
+  "path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18_p0.001_Z_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18_p0.001_Z_init.stim",
+    "sha256": "dea398b0607795adb2ff772d2baccaf6a064a1e6dc3cefa7cd349d5715a7af2a",
+    "decoder": "path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18",
+    "basis": "Z",
+    "p": 0.001,
+    "model": "decoders/path_graph_between_block_ZZ_UQ_210_6_16_to_UQ_306_54_18/models/Z",
+    "requirements": "requirements.txt"
+  },
+  "path_graph_different_sector_XX_UQ_306_54_18_p0.001_X_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_different_sector_XX_UQ_306_54_18_p0.001_X_init.stim",
+    "sha256": "ce538f4f2aeb7471e9e1fafc82355729d636db64c3bcb10f8c8a943545063dc2",
+    "decoder": "path_graph_different_sector_XX_UQ_306_54_18_X_init",
+    "basis": "X",
+    "p": 0.001,
+    "model": "decoders/path_graph_different_sector_XX_UQ_306_54_18_X_init/models/decoding/X",
+    "packed_predictions": true,
+    "requirements": "requirements.txt"
+  },
+  "path_graph_different_sector_XX_UQ_306_54_18_p0.001_Z_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_different_sector_XX_UQ_306_54_18_p0.001_Z_init.stim",
+    "sha256": "987478248859f2aa373d3cb005d9863bc24de575e12d565e01e3356532591d2d",
+    "decoder": "path_graph_different_sector_XX_UQ_306_54_18_Z_init",
+    "basis": "Z",
+    "p": 0.001,
+    "model": "decoders/path_graph_different_sector_XX_UQ_306_54_18_Z_init/models/decoding/Z",
+    "packed_predictions": true,
+    "requirements": "requirements.txt"
+  },
+  "path_graph_same_sector_XX_UQ_306_54_18_p0.001_X_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_same_sector_XX_UQ_306_54_18_p0.001_X_init.stim",
+    "sha256": "68f11cf5b1dc254aa1902473b8ea0c5d97eae7e653657e9aad455588562e0fa3",
+    "decoder": "path_graph_same_sector_XX_UQ_306_54_18_X_init",
+    "basis": "X",
+    "p": 0.001,
+    "model": "decoders/path_graph_same_sector_XX_UQ_306_54_18_X_init/parameters/X_init",
+    "requirements": "requirements.txt"
+  },
+  "path_graph_same_sector_XX_UQ_306_54_18_p0.001_Z_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_same_sector_XX_UQ_306_54_18_p0.001_Z_init.stim",
+    "sha256": "d6116f9b478b70b65d419c6d8fd659d1788af306a73b1462a14510d5872c88e6",
+    "decoder": "path_graph_same_sector_XX_UQ_306_54_18_Z_init",
+    "basis": "Z",
+    "p": 0.001,
+    "model": "decoders/path_graph_same_sector_XX_UQ_306_54_18_Z_init/parameters/Z_init",
+    "requirements": "requirements-surgery.txt"
+  },
+  "path_graph_single_X_UQ_306_54_18_p0.001_X_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_single_X_UQ_306_54_18_p0.001_X_init.stim",
+    "sha256": "dfcda0205fb60290c33913de4d2d53b8d2f88f40b4ee7cc0613eec857cf5ff08",
+    "decoder": "path_graph_single_X_UQ_306_54_18_X_init",
+    "basis": "X",
+    "p": 0.001,
+    "model": "decoders/path_graph_single_X_UQ_306_54_18_X_init/parameters/X_init",
+    "requirements": "requirements-surgery.txt"
+  },
+  "path_graph_single_X_UQ_306_54_18_p0.001_Z_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_single_X_UQ_306_54_18_p0.001_Z_init.stim",
+    "sha256": "2258059b4d3fb18f82e34d975faf2c1f8a27d2895e1b9f45960647058a03a9d3",
+    "decoder": "path_graph_single_X_UQ_306_54_18_Z_init",
+    "basis": "Z",
+    "p": 0.001,
+    "model": "decoders/path_graph_single_X_UQ_306_54_18_Z_init/parameters/Z_init",
+    "requirements": "requirements-surgery.txt"
+  },
+  "path_graph_single_Y_UQ_306_54_18_p0.001_X_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_single_Y_UQ_306_54_18_p0.001_X_init.stim",
+    "sha256": "b9b739ecf008911cd0e3abd683514dbb410b88bc6f7e6fc1bc515820e0fc5f96",
+    "decoder": "path_graph_single_Y_UQ_306_54_18_X_init",
+    "basis": "X",
+    "p": 0.001,
+    "model": "decoders/path_graph_single_Y_UQ_306_54_18_X_init/parameters/X_init",
+    "uses_chunk_seed": true,
+    "requirements": "requirements.txt"
+  },
+  "path_graph_single_Y_UQ_306_54_18_p0.001_Z_init": {
+    "circuit": "circuits/path_graph_surgery/path_graph_single_Y_UQ_306_54_18_p0.001_Z_init.stim",
+    "sha256": "62e8e285d55ec251db3e77fa0a579d3233904faf3239e42e4481bf00c4ec0623",
+    "decoder": "path_graph_single_Y_UQ_306_54_18_Z_init",
+    "basis": "Z",
+    "p": 0.001,
+    "model": "decoders/path_graph_single_Y_UQ_306_54_18_Z_init/parameters/Z_init",
+    "requirements": "requirements-surgery.txt"
+  },
+  "memory_UQ_306_54_18_40_rounds_window3_p0.001_X_init": {
+    "circuit": "circuits/memory/memory_UQ_306_54_18_40_rounds_window3_p0.001_X_init.stim",
+    "sha256": "668ce52adc79297dbee617d11b5207e813eeed9dd5675cdbe7103e5118d800e9",
+    "decoder": "memory_UQ_306_54_18_40_rounds_window3_p001",
+    "basis": "X",
+    "p": 0.001,
+    "requirements": "requirements.txt"
+  },
+  "ccz_preparation_80_3_4_CNOT_native": {
+    "circuit": "circuits/ccz_preparation/CNOT_native/factory_80_3_4_df4.stim",
+    "sha256": "23b04207a6f18d3404de0341d6d6cfef270c34d8f445ec059bcff4d2140cd945",
+    "decoder": "ccz_preparation_80_3_4",
+    "p": 0.001,
+    "record_layout": {
+      "D": 0,
+      "SX": 142,
+      "SZ": 184,
+      "META": 226,
+      "H": 239,
+      "BETA": 302,
+      "LX": 319,
+      "LZ": 322,
+      "ND": 142,
+      "NX": 42,
+      "NZ": 42,
+      "NFLAGS": 13,
+      "LATENT": 63,
+      "NBETA": 17,
+      "STABS": 14,
+      "WIDTH": 325
+    },
+    "sidecar_sha256": "7f552154a66a189a5125302944cfeb59bf6a40ccf0c3823009be1611a7c6e005",
+    "native_gate": "CNOT",
+    "requirements": "decoders/ccz_common/requirements.txt"
+  },
+  "ccz_preparation_120_3_6_CNOT_native": {
+    "circuit": "circuits/ccz_preparation/CNOT_native/factory_120_3_6_df5.stim",
+    "sha256": "6e51a666feb3f5ebf4f0aa02d0f7a9f76d1cec5094bf0330df1c810dfe01ee0e",
+    "decoder": "ccz_preparation_120_3_6",
+    "p": 0.001,
+    "record_layout": {
+      "D": 0,
+      "SX": 242,
+      "SZ": 347,
+      "META": 449,
+      "H": 567,
+      "BETA": 655,
+      "LX": 687,
+      "LZ": 690,
+      "ND": 242,
+      "NX": 105,
+      "NZ": 102,
+      "NFLAGS": 118,
+      "LATENT": 88,
+      "NBETA": 32,
+      "STABS": 29,
+      "WIDTH": 693
+    },
+    "sidecar_sha256": "ec9acaf914a7626602c5e78997682fbd1ff82e78a3c05e42c66c52a508d01919",
+    "native_gate": "CNOT",
+    "requirements": "decoders/ccz_common/requirements.txt"
+  },
+  "ccz_preparation_120_3_6_CZ_native": {
+    "circuit": "circuits/ccz_preparation/CZ_native/factory_120_3_6_df5_cz_native.stim",
+    "sha256": "bc6574fae95b468fe92a93eec9bb9b1310e0dfcd6a1d9c33d0fe6367231a01d6",
+    "decoder": "ccz_preparation_120_3_6",
+    "p": 0.001,
+    "record_layout": {
+      "D": 0,
+      "SX": 242,
+      "SZ": 347,
+      "META": 449,
+      "H": 567,
+      "BETA": 655,
+      "LX": 687,
+      "LZ": 690,
+      "ND": 242,
+      "NX": 105,
+      "NZ": 102,
+      "NFLAGS": 118,
+      "LATENT": 88,
+      "NBETA": 32,
+      "STABS": 29,
+      "WIDTH": 693
+    },
+    "sidecar_sha256": "fa74249e6d0bbcd77edc69e555b5e5e430510aa3694775d688f8b19429df3635",
+    "equivalent_sample_sidecar_sha256": ["513b7bc7f2ff0916e9cf33a50bc9e99486c76ba52e4760874beec7ae892a7f1c"],
+    "native_gate": "CZ",
+    "requirements": "decoders/ccz_common/requirements.txt"
+  },
+  "ccz_preparation_160_3_6_CNOT_native": {
+    "circuit": "circuits/ccz_preparation/CNOT_native/factory_160_3_6_df6.stim",
+    "sha256": "80e7df7871cf16c025cfd0cf6277c62c5603b11ea7f4e5e0c7ee1933dc094950",
+    "decoder": "ccz_preparation_160_3_6",
+    "p": 0.001,
+    "record_layout": {
+      "D": 0,
+      "SX": 398,
+      "SZ": 518,
+      "META": 635,
+      "H": 770,
+      "BETA": 898,
+      "LX": 930,
+      "LZ": 933,
+      "ND": 398,
+      "NX": 120,
+      "NZ": 117,
+      "NFLAGS": 135,
+      "LATENT": 128,
+      "NBETA": 32,
+      "STABS": 29,
+      "WIDTH": 936
+    },
+    "sidecar_sha256": "f4a8de91d256894f43177d16181af893f7023de9a3a1f121f52f074452a9e5ba",
+    "native_gate": "CNOT",
+    "requirements": "decoders/ccz_common/requirements.txt"
+  },
+  "ccz_preparation_224_9_6_CNOT_native": {
+    "circuit": "circuits/ccz_preparation/CNOT_native/factory_224_9_6_df5.stim",
+    "sha256": "f054331762799dcb74c18da98cc51e6375619489fe5b2c7a13e6666fc4834998",
+    "decoder": "ccz_preparation_224_9_6",
+    "p": 0.001,
+    "record_layout": {
+      "D": 0,
+      "SX": 473,
+      "SZ": 779,
+      "META": 1085,
+      "H": 1085,
+      "BETA": 1247,
+      "LX": 1309,
+      "LZ": 1312,
+      "ND": 473,
+      "NX": 306,
+      "NZ": 306,
+      "NFLAGS": 0,
+      "LATENT": 162,
+      "NBETA": 62,
+      "STABS": 53,
+      "WIDTH": 1315
+    },
+    "sidecar_sha256": "7558b73baa4fee655dc066d31c2b9c6e92ccca46da35089321efb461a60a3339",
+    "native_gate": "CNOT",
+    "requirements": "decoders/ccz_preparation_224_9_6/requirements.txt"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "graph_sha256": "9fd7cf446aeca730678f763f06802d6947cadb928f1f51de6d06d76db6909b5e",
+  "stages": {
+    "T1F": {
+      "mean": 91.94432506580353,
+      "standard_deviation": 25.14536189648454,
+      "review_all": false
+    },
+    "T1R1": {
+      "mean": 114.68726791687011,
+      "standard_deviation": 27.267174930858143,
+      "review_all": false
+    },
+    "T1R2": {
+      "mean": 124.43302602998054,
+      "standard_deviation": 28.74720349902043,
+      "review_all": false
+    },
+    "T1R3": {
+      "mean": 120.9417736530304,
+      "standard_deviation": 27.950982340239303,
+      "review_all": false
+    },
+    "T2": {
+      "mean": 131.76428971724076,
+      "standard_deviation": 31.371345754111267,
+      "review_all": false
+    }
+  }
+}

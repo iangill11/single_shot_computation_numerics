@@ -1,0 +1,12 @@
+{
+  "basis": "Z",
+  "chunk_shots": 1048576,
+  "batch_shots": 8192,
+  "full_matrices": {
+    "Z": {
+      "path": "dem/c51_fullcheck_306_54_18_xyz_p0.001_r18_zinit_uniform_gari_matrices.npz",
+      "sha256": "aaab2e6373f2d70a44f96801e70ab223ecc1237b8cbfdd01630afe9221018fad",
+      "bytes": 35896140
+    }
+  }
+}

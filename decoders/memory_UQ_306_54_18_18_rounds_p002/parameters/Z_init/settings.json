@@ -1,0 +1,278 @@
+{
+  "basis": "Z",
+  "ensemble": {
+    "stem": "c51_fullcheck_306_54_18_xyz_p0.002_r18_zinit_uniform",
+    "dem_file": "",
+    "matrices_npz": "",
+    "base_seed": 2026111200,
+    "sampler_circuit_file": "circuits/memory/memory_UQ_306_54_18_18_rounds_p0.002_Z_init.stim",
+    "t1_use_gari": false,
+    "t1_init_dets_only": true,
+    "t1_shots_per_batch": 2048,
+    "t1_k": 224,
+    "t1_n_iters": 30,
+    "t1_algorithm": "hybrid",
+    "t1_hybrid_sp_iters": 10,
+    "t1_var_nwy": 4,
+    "t1_alpha_max": 1.0,
+    "t1_alpha_tau": 4.0,
+    "t1_portfolio": [
+      [
+        "screen_winner_a_s1002_K112",
+        2026101002,
+        112
+      ],
+      [
+        "screen_winner_b_s1013_K112",
+        2026101013,
+        112
+      ]
+    ],
+    "t1_portfolio_row_blocks": 19,
+    "t1_relay_attempts": 0,
+    "t1_relay_batch_size": 256,
+    "t1_relay_k": 224,
+    "t1_relay_n_iters": 30,
+    "t1_relay_algorithm": "hybrid",
+    "t1_relay_hybrid_sp_iters": 6,
+    "t1_relay_var_nwy": 4,
+    "t1_relay_alpha_max": 0.95,
+    "t1_relay_alpha_tau": 4.0,
+    "t1_relay_n_legs": 2,
+    "t2_use_gari": false,
+    "t2_init_dets_only": true,
+    "t2_compact_init": true,
+    "t2_n_warps": 8,
+    "t2_shots_per_batch": 256,
+    "t2_k": 64,
+    "t2_batch_size": 128,
+    "t2_portfolio_order_seeds": [
+      2026106004,
+      2026106001
+    ],
+    "t2_portfolio_row_blocks": 19,
+    "t2_relay_base_seed": 12345,
+    "t2_priors": [
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "t2_quorum": 3,
+    "t2_num_slots": 1,
+    "t2_num_sets": 12,
+    "t2_leg_max_iter": 30,
+    "t2_gamma0": 0.1,
+    "t2_gamma0_iters": 30,
+    "t2_gamma_center": 0.21,
+    "t2_gamma_width": 0.9,
+    "t2_alpha": 1.0,
+    "t2_alpha_const": true,
+    "t2_tau": 5.0,
+    "t2_stop_nconv": 1,
+    "t3_cpu": 32,
+    "t3_prep_timeout_s": 3600,
+    "t3_a_batch_size": 128,
+    "t3_a_timeout_s": 3600,
+    "t3_c_batch_size": 4096,
+    "t3_c_timeout_s": 14400,
+    "t3_d_batch_size": 4096,
+    "t3_d_timeout_s": 14400,
+    "phase0_variants": [
+      [
+        "std",
+        1.0,
+        0.0,
+        0
+      ],
+      [
+        "rnd",
+        1.0,
+        0.0,
+        1000000
+      ],
+      [
+        "opt",
+        0.8,
+        0.0,
+        100000
+      ],
+      [
+        "pes",
+        1.2,
+        0.0,
+        200000
+      ],
+      [
+        "thm",
+        1.0,
+        0.2,
+        300000
+      ]
+    ],
+    "phase0_iters": 100,
+    "phase0_alpha_max": 0.99,
+    "phase0_tau": 5.0,
+    "phase0_require_quorum": true,
+    "phase0_quorum": 3,
+    "phase0_seeds_per_variant": 2,
+    "t3_pair_phase0_phase2": true,
+    "phase2_variants": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8,
+        0.0
+      ],
+      [
+        1.2,
+        0.0
+      ],
+      [
+        1.0,
+        0.2
+      ],
+      [
+        0.8,
+        0.2
+      ],
+      [
+        1.2,
+        0.2
+      ]
+    ],
+    "phase2_runs": 40,
+    "phase2_iters": 100,
+    "phase2_alpha_max": 0.9,
+    "phase2_tau": 5.0,
+    "phase2_min_cost_select": false,
+    "phase2_use_memory": true,
+    "phase2_gamma0": 0.1,
+    "phase2_gamma0_iters": 80,
+    "phase2_gamma_center": 0.21,
+    "phase2_gamma_width": 0.9,
+    "phase2_stop_nconv": 5,
+    "phase2_quorum": 3,
+    "phase3_tau": 5.0,
+    "phase3_single_variants": [
+      [
+        "gc1",
+        0.8,
+        1000,
+        0.3,
+        0.99,
+        null
+      ],
+      [
+        "gc2",
+        0.6,
+        1000,
+        0.1,
+        0.9,
+        null
+      ],
+      [
+        "gc3",
+        0.7,
+        500,
+        0.2,
+        0.99,
+        null
+      ],
+      [
+        "gc5",
+        0.6,
+        200,
+        0.1,
+        0.8,
+        null
+      ],
+      [
+        "gc6",
+        1.2,
+        500,
+        0.3,
+        0.9,
+        null
+      ],
+      [
+        "gc7",
+        1.1,
+        1000,
+        0.2,
+        0.9,
+        null
+      ],
+      [
+        "gc8",
+        1.5,
+        1000,
+        0.2,
+        0.9,
+        null
+      ],
+      [
+        "gc9",
+        0.5,
+        200,
+        0.2,
+        0.9,
+        null
+      ],
+      [
+        "gc10",
+        1.1,
+        500,
+        0.3,
+        0.8,
+        null
+      ],
+      [
+        "gc11",
+        1.3,
+        500,
+        0.0,
+        0.99,
+        null
+      ],
+      [
+        "gc12",
+        0.5,
+        1000,
+        0.1,
+        0.8,
+        null
+      ],
+      [
+        "gc13",
+        0.5,
+        1000,
+        0.3,
+        0.95,
+        null
+      ]
+    ],
+    "phase3_n_seeds_default": 10,
+    "t3f_timeout_s": 1500,
+    "gurobi_license_file": "",
+    "t3f_ip_time_limit_subdem_s": 450.0,
+    "t3f_ip_full_time_limit_s": 300.0,
+    "t3f_ip_redecode_timeouts": false,
+    "t3f_ip_gap_threshold": 0.5,
+    "t3f_ip_full_gap_threshold": 0.1,
+    "t3f_ip_hops": 1,
+    "t3f_ip_init_dets_only": true,
+    "t3f_ip_timeout_s": 3900,
+    "t3f_ip_cpu": 8,
+    "t3g_enable": true,
+    "t3g_on_any_uncertified": true,
+    "t3g_cpu": 24,
+    "t3g_gap_target": 0.1,
+    "t3g_time_limit_s": 7200.0,
+    "t3g_timeout_s": 8100,
+    "gari_matrices_npz": "",
+    "n_measured_observables": 0
+  }
+}

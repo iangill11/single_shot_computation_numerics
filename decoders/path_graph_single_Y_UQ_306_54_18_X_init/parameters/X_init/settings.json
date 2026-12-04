@@ -1,0 +1,91 @@
+{
+  "thresholds": {
+    "exact_marginal_prior_mean": 91.68323720284235,
+    "exact_marginal_prior_sd": 24.969136779201648,
+    "extreme_cost": 191.55978431964894,
+    "extreme_count": 48,
+    "finite_found_class_gap_review": 30,
+    "native_BP_failed_review_cost": 166.5906475404473,
+    "native_BP_failed_review_count": 40,
+    "review_cost": 191.55978431964894,
+    "review_count": 48
+  },
+  "phases": [
+    [
+      "delta",
+      8,
+      16
+    ],
+    [
+      "delta",
+      24,
+      16
+    ],
+    [
+      "delta",
+      40,
+      16
+    ],
+    [
+      "delta",
+      80,
+      16
+    ],
+    [
+      "original",
+      80,
+      16
+    ],
+    [
+      "delta",
+      160,
+      16
+    ],
+    [
+      "original",
+      160,
+      16
+    ],
+    [
+      "delta",
+      320,
+      16
+    ],
+    [
+      "original",
+      320,
+      16
+    ],
+    [
+      "delta",
+      320,
+      64
+    ],
+    [
+      "original",
+      320,
+      64
+    ],
+    [
+      "delta",
+      640,
+      64
+    ],
+    [
+      "original",
+      640,
+      64
+    ],
+    [
+      "delta",
+      1280,
+      64
+    ],
+    [
+      "original",
+      1280,
+      64
+    ]
+  ],
+  "circuit_sha256": "b9b739ecf008911cd0e3abd683514dbb410b88bc6f7e6fc1bc515820e0fc5f96"
+}

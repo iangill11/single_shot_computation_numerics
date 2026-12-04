@@ -1,0 +1,50 @@
+{
+  "bp_on_nonpaired_routes": true,
+  "bp_settings": [
+    [
+      1000003,
+      24,
+      1.0,
+      0.0
+    ],
+    [
+      2000006,
+      48,
+      0.8,
+      0.5
+    ],
+    [
+      3000009,
+      48,
+      1.2,
+      1.0
+    ],
+    [
+      4000012,
+      96,
+      1.0,
+      1.5
+    ]
+  ],
+  "unconstrained_trials": 2,
+  "ip_enabled": true,
+  "ip_levels": [
+    {
+      "name": "short",
+      "fixed_context_work": 1.0,
+      "free_context_work": 2.0,
+      "stage_emergency_seconds": 8.0,
+      "minimum_hypothesis_NLL": 70.0
+    },
+    {
+      "name": "strong",
+      "fixed_context_work": 5.0,
+      "free_context_work": 10.0,
+      "stage_emergency_seconds": 30.0,
+      "minimum_hypothesis_NLL": 75.0
+    }
+  ],
+  "improvement_epsilon": 1e-08,
+  "max_cached_source_contexts": 8,
+  "bp_min_hypothesis_NLL": 52.0
+}

@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.14.1
+stim==1.16.0
+pymatching==2.4.0
+gurobipy==13.0.1
+ldpc==2.4.1
+cupy-cuda12x==13.6.0; platform_system == "Linux"

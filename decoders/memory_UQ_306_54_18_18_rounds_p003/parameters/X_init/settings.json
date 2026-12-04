@@ -1,0 +1,109 @@
+{
+  "basis": "X",
+  "circuit_sha256": "abb1bce6d26aa0be232204092d98a09227005f5624ff065f562204fce543b010",
+  "initial": {
+    "decoder_seed": 20261103,
+    "search_mode": "AC",
+    "seconds_per_shot": 120,
+    "workers": 8
+  },
+  "refinement": {
+    "native_message_clip": 16,
+    "search_mode": "CA",
+    "decoder_seed": 2026110951,
+    "seconds_per_shot": 600,
+    "workers": 8,
+    "capture_soft": true,
+    "osd_k": 128,
+    "config_overrides": {
+      "phase2_alpha_max": 0.7,
+      "phase2_gamma_center": 0.1,
+      "phase2_gamma_width": 0.4,
+      "phase2_runs": 96,
+      "phase2_iters": 120,
+      "phase0_alpha_max": 0.7
+    }
+  },
+  "schedules": [
+    {
+      "name": "alpha50",
+      "seed": 2026110700,
+      "k": 128,
+      "alpha": 0.5,
+      "llr_clip": 16,
+      "priors": [
+        [
+          1.0,
+          0.1
+        ]
+      ],
+      "repeats": 4,
+      "sets": 96,
+      "iterations": 120,
+      "gamma0": 0.0,
+      "gamma0_iters": 200,
+      "gamma_center": 0.1,
+      "gamma_width": 0.4
+    },
+    {
+      "name": "alpha60",
+      "seed": 2026110701,
+      "k": 128,
+      "alpha": 0.6,
+      "llr_clip": 16,
+      "priors": [
+        [
+          1.0,
+          0.1
+        ]
+      ],
+      "repeats": 4,
+      "sets": 96,
+      "iterations": 120,
+      "gamma0": 0.0,
+      "gamma0_iters": 200,
+      "gamma_center": 0.1,
+      "gamma_width": 0.4
+    },
+    {
+      "name": "alpha70",
+      "seed": 2026110702,
+      "k": 128,
+      "alpha": 0.7,
+      "llr_clip": 16,
+      "priors": [
+        [
+          1.0,
+          0.1
+        ]
+      ],
+      "repeats": 4,
+      "sets": 96,
+      "iterations": 120,
+      "gamma0": 0.0,
+      "gamma0_iters": 200,
+      "gamma_center": 0.1,
+      "gamma_width": 0.4
+    },
+    {
+      "name": "alpha80",
+      "seed": 2026110703,
+      "k": 128,
+      "alpha": 0.8,
+      "llr_clip": 16,
+      "priors": [
+        [
+          1.0,
+          0.1
+        ]
+      ],
+      "repeats": 4,
+      "sets": 96,
+      "iterations": 120,
+      "gamma0": 0.0,
+      "gamma0_iters": 200,
+      "gamma_center": 0.1,
+      "gamma_width": 0.4
+    }
+  ]
+}

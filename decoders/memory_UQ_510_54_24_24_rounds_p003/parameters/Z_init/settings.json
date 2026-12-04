@@ -1,0 +1,63 @@
+{
+  "basis": "Z",
+  "parameters": {
+    "base_seed": 2026092402,
+    "t1_use_gari": false,
+    "t1_init_dets_only": true,
+    "t1_shots_per_batch": 2048,
+    "t1_k": 192,
+    "t1_n_iters": 80,
+    "t1_algorithm": "hybrid",
+    "t1_hybrid_sp_iters": 27,
+    "t1_var_nwy": 8,
+    "t1_alpha_max": 0.99,
+    "t1_alpha_tau": 8.0,
+    "t1_relay_attempts": 4,
+    "t1_relay_batch_size": 512,
+    "t1_relay_k": 160,
+    "t1_relay_n_iters": 80,
+    "t1_relay_algorithm": "hybrid",
+    "t1_relay_hybrid_sp_iters": 60,
+    "t1_relay_var_nwy": 8,
+    "t1_relay_alpha_max": 0.99,
+    "t1_relay_alpha_tau": 8.0,
+    "t1_relay_n_legs": 3,
+    "t2_use_gari": false,
+    "t2_init_dets_only": true,
+    "t2_compact_init": true,
+    "t2_shots_per_batch": 256,
+    "t2_batch_size": 64,
+    "t2_k": 128,
+    "t2_n_warps": 8,
+    "t2_num_slots": 1,
+    "t2_num_sets": 32,
+    "t2_leg_max_iter": 160,
+    "t2_gamma0": 0.1,
+    "t2_gamma0_iters": 40,
+    "t2_gamma_center": 0.21,
+    "t2_gamma_width": 0.3,
+    "t2_alpha": 0.85,
+    "t2_alpha_const": true,
+    "t2_tau": 5.0,
+    "t2_quorum": 1,
+    "t2_stop_nconv": 1,
+    "t2_priors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.85,
+        0.0
+      ],
+      [
+        1.15,
+        0.0
+      ]
+    ],
+    "t3_cpu": 32,
+    "t3_a_batch_size": 256,
+    "t3_c_batch_size": 64,
+    "t3_d_batch_size": 4
+  }
+}

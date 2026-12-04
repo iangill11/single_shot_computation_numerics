@@ -1,0 +1,14 @@
+{
+  "artifacts": {
+    "graph.npz": "9fd7cf446aeca730678f763f06802d6947cadb928f1f51de6d06d76db6909b5e",
+    "graph_csr.npz": "559efbcee7ccc9aea5cd1c71b3f6a7045e162c2a1aa102daebc9a85516065b4d",
+    "input_detector_projection.npz": "998ad562c3addb7848b2b57593b9e75169f79a0ee4c8e0cfcc009e746957a937",
+    "rows.npz": "4848eeab9ecd3a38c987eff71dbc474e127e00c9ebbfd81ea7dca74fd8fab7d6"
+  },
+  "input_detector_projection_file": "input_detector_projection.npz",
+  "input_detector_projection_sha256": "998ad562c3addb7848b2b57593b9e75169f79a0ee4c8e0cfcc009e746957a937",
+  "input_full_detectors": 1632,
+  "full_detectors": 1339,
+  "output_order_binding": "cd3761a389baad2c3afbcfdcfc85cf6bd079a1fdf719d51ab97324f04d2c8d37",
+  "graph_sha256": "9fd7cf446aeca730678f763f06802d6947cadb928f1f51de6d06d76db6909b5e"
+}

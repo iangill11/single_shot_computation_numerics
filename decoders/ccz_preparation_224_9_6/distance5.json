@@ -1,0 +1,85 @@
+{
+  "full_factory_fault_distance_certified": true,
+  "accepted_fault_distance_lower_bound": 5,
+  "corrects_through": 4,
+  "certificate_sha256": "554af788115d8662fa66b2611c12bda31d9512b1410681b17390136d1c49391b",
+  "export_sha256": {
+    ".stim": "f054331762799dcb74c18da98cc51e6375619489fe5b2c7a13e6666fc4834998",
+    ".qasm": "0e7596a907f4a47f3186a5ee54a0772aec750c6d8c56feea3997fdccac39a92f",
+    ".T.json": "7558b73baa4fee655dc066d31c2b9c6e92ccca46da35089321efb461a60a3339"
+  },
+  "kraus_branches": [
+    {
+      "outcome": 0,
+      "flip": 0,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "outcome": 0,
+      "flip": 1,
+      "matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "outcome": 1,
+      "flip": 0,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "outcome": 1,
+      "flip": 1,
+      "matrix": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "X": {
+      "stem": "UQ_510_54_24_24_rounds_p002_X_init",
+      "circuit_sha256": "756e0f6110d15038203f8cbde7e9f95c298a5e13efb90e80e6cd2d25c076a618",
+      "graph_sha256": "ce80f85efd4bef69b55d5b3de257fe6d740d65142da448e8486181e68ec211bb",
+      "gari_sha256": "2d40f47fa882cbd53033aefb5545ffb50e86f60906e310852a0aae3b4376f4c8",
+      "t2": {
+        "alpha": 0.85,
+        "alpha_constant": true,
+        "gamma0": 0.3,
+        "gamma0_iterations": 40,
+        "gamma_center": 0.21,
+        "gamma_width": 0.5,
+        "inner_batch_size": 64,
+        "k": 96,
+        "leg_iterations": 80,
+        "n_warps": 8,
+        "num_sets": 12,
+        "num_slots": 1,
+        "outer_batch_size": 256,
+        "priors": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "quorum": 1,
+        "stop_nconv": 1,
+        "system": "compact_init",
+        "tau": 8.0
+      },
+      "circuit": "../../../../circuits/memory/memory_UQ_510_54_24_24_rounds_p0.002_X_init.stim"
+    }
+  }
+}
